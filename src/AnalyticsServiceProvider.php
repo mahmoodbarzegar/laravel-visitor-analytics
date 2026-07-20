@@ -12,6 +12,7 @@ class AnalyticsServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
+        $this->mergeConfigFrom(__DIR__.'/../config/analytics.php', 'analytics');
 
     }
 
@@ -20,6 +21,7 @@ class AnalyticsServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+
         $this->loadMigrationsFrom(__DIR__.'/../database/migrations');
 
         $router = $this->app['router'];

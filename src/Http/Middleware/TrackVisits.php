@@ -22,6 +22,10 @@ class TrackVisits
 
         $response = $next($request);
 
+        if (! config('analytics.enabled', true)) {
+            return $response;
+        }
+
         $agent = new Agent();
 
         if ($request->isMethod('get') && !$agent->isRobot()) {
