@@ -1,8 +1,44 @@
 {
   "name": "laravel-visitor-analytics/laravel-visitor-analytics",
+  "description": "A lightweight, self-hosted, and privacy-focused visitor tracking package for Laravel applications.",
+  "keywords": [
+    "laravel",
+    "analytics",
+    "visitor-tracking",
+    "statistics",
+    "dashboard"
+  ],
+  "homepage": "https://github.com/mahmoodbarzegar/laravel-visitor-analytics",
+  "type": "library",
+  "authors": [
+    {
+      "name": "Mahmood Barzegar",
+      "homepage": "https://github.com/mahmoodbarzegar"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/mahmoodbarzegar/laravel-visitor-analytics/issues",
+    "source": "https://github.com/mahmoodbarzegar/laravel-visitor-analytics"
+  },
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/database": "^10.0|^11.0|^12.0",
+    "illuminate/routing": "^10.0|^11.0|^12.0",
+    "jenssegers/agent": "^2.6"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0|^10.0",
+    "phpunit/phpunit": "^10.0|^11.0"
+  },
   "autoload": {
     "psr-4": {
       "LaravelVisitorAnalytics\\LaravelVisitorAnalytics\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "LaravelVisitorAnalytics\\LaravelVisitorAnalytics\\Tests\\": "tests/"
     }
   },
   "extra": {
@@ -12,7 +48,9 @@
       ]
     }
   },
-  "require": {
-    "jenssegers/agent": "^2.6"
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true
   }
 }

@@ -44,6 +44,3 @@ Top Pages: Discover which URLs are performing best.
 
 Key Metrics: Total visits vs. Unique visitors.
 
-#  🔒 Privacy & Security
-This package stores data locally on your server. No data is shared with third parties, making it a great choice for GDPR compliance.
-
