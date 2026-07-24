@@ -32,5 +32,11 @@ class AnalyticsServiceProvider extends ServiceProvider
         $this->loadViewsFrom(__DIR__.'/../src/resources/views', 'analytics');
 
         $this->loadRoutesFrom(__DIR__.'/../src/routes/web.php');
+
+        if ($this->app->runningInConsole()) {
+            $this->publishes([
+                __DIR__.'/../config/analytics.php' => config_path('analytics.php'),
+            ], 'analytics-config');
+        }
     }
 }
